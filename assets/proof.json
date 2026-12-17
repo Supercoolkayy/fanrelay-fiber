@@ -1,0 +1,55 @@
+{
+  "network": "Fibd",
+  "genesis": "0x45de778a0b09a4d6a48f6ec5c0fe5554baa549aa9852f1ba4a6db01a7b766ad4",
+  "channels": {
+    "artist": {
+      "pubkey": "03667697ee0cdbf22ebd3a16d2839e96a1a94af743e2de105bd2b2063e8dcafa9a",
+      "outpoint": "0xa27cb842523b8c9a6f4a89b16683f2a256d45d61e5f088dabee02753dca59efb00000000"
+    },
+    "creator": {
+      "pubkey": "02cbe60661e434051146f4bfb858a641ce975f08a8beff0d5d0a4f79bcae83b9fa",
+      "outpoint": "0xd69d2a7bc8e74cd24b5384ccd78a5779522bc83ad9419a69b141acb83fdaf21300000000"
+    },
+    "promoter": {
+      "pubkey": "0338b09309b69187fe2545915b51c404daa77bb7ec508d4a4cca03f15671f67c3f",
+      "outpoint": "0x29505a6afe7c1a07fbd2a6d3e5d1d5fc8413f590eae5e69aa25fa016d4c0f71400000000"
+    },
+    "wallet": {
+      "pubkey": "0314bb218e2f247c7744bf2eda80b5196219dd93111f9641450283b9165934a219",
+      "outpoint": "0xafbbef6b88f0ae278b4fcb7d75c68388e9dffd9ca7986ce47206585e7296c7bf00000000"
+    }
+  },
+  "payments": [
+    {
+      "label": "Funding",
+      "from": "artist",
+      "to": "pool",
+      "amount": 5,
+      "hash": "0x44358f14497f46df349273fef9cc57a4ca404dda09114eb4bcc53f6d4ff51f44",
+      "status": "Success",
+      "received": "Paid",
+      "feeShannons": 0
+    },
+    {
+      "label": "Creator payout",
+      "from": "pool",
+      "to": "wallet",
+      "amount": 4,
+      "hash": "0xccab884a9629eb8ae6e487d530e8781f331f27d7014f9470e2db405fe94fe628",
+      "status": "Success",
+      "received": "Paid",
+      "feeShannons": 0
+    },
+    {
+      "label": "Promoter payout",
+      "from": "pool",
+      "to": "wallet",
+      "amount": 1,
+      "hash": "0x915721360d3d2cb5689909933d2ce75a3c72fa71c1b5a126ece9e7e5acad99e1",
+      "status": "Success",
+      "received": "Paid",
+      "feeShannons": 0
+    }
+  ],
+  "recorded": "2026-12-16T21:48:00.562Z"
+}
