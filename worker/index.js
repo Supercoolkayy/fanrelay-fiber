@@ -7,6 +7,7 @@ const mime = {
   woff2: 'font/woff2',
   webm: 'video/webm',
   json: 'application/json',
+  vtt: 'text/vtt; charset=utf-8',
   mp4: 'video/mp4',
 };
 function resource(path, request) {
