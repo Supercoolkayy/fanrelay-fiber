@@ -576,10 +576,11 @@ function completedRun(run) {
 }
 function demo() {
   return `${heading('Proof of payment', 'One approval. Two payouts.', 'Watch an artist fund a song challenge on a local CKB devnet and see a creator and a promoter collect independently.')}
+  <section class="panel"><video controls playsinline poster="/assets/hero.webp" preload="metadata" src="/assets/walkthrough.mp4?v=2">
+    <track kind="captions" label="English" srclang="en" src="/assets/demo.vtt">
+  </video><p>3 min 29 sec · Follow a sample TikTok entry from campaign funding to both payouts, then see the creator reuse their earnings. All four payments ran on a private Fiber devnet.</p></section>
+  <section class="panel"><h2>Payments in the video</h2><div id="evidence"></div>${link('/assets/receipts.json', 'View signed receipts', 'plain')}</section>
   ${contest() ? '<section class="panel proof-box" id="activity"></section>' : ''}
-  <div class="split"><section class="panel"><video controls playsinline poster="/assets/hero.webp" preload="metadata" src="/assets/walkthrough.mp4"></video>
-  <p>FanRelay creates receiving invoices behind the scenes. The wallet keeps each person’s balance separate. The submission uses a test video link. The payments settle in test CKB.</p></section>
-  <section class="panel"><h2>Recorded payments</h2><div id="evidence"></div>${link('/assets/proof.json', 'View settlement records', 'plain')}</section></div>
   <div class="band"><div><h2>Try it with a friend.</h2><p>Launch a campaign and send the link. Each person can follow their own progress in Rewards.</p></div>${link('/new', 'Launch campaign')}</div>`;
 }
 
@@ -770,12 +771,13 @@ async function render(top = false) {
             .join('')}</div>
           </details>${actions(me?.station?.online ? button('tour-home', 'Try all three roles') : '', button('refresh', 'Refresh payments', 'btn secondary'))}`;
       }
-      const proof = await fetch('/assets/proof.json').then((r) => r.json());
+      const proof = await fetch('/assets/receipts.json').then((r) => r.json());
       if (version !== revision) return;
-      $('#evidence').innerHTML = proof.payments
+      const labels = { fund: 'Artist deposit', creator: 'Creator reward', promoter: 'Promoter bonus', reuse: 'New campaign' };
+      $('#evidence').innerHTML = proof
         .map(
-          (p) =>
-            `<details open><summary>${esc(p.label)} · ${esc(p.amount)} CKB</summary><p>${esc(p.status)} · ${esc(p.received)}</p><code>${esc(p.hash)}</code></details>`
+          ({ receipt: p }) =>
+            `<details open><summary>${esc(labels[p.kind])} · ${ckb(p.amount)}</summary><p>${esc(p.payer)} · ${esc(p.receiver)}</p><code>${esc(p.hash)}</code></details>`
         )
         .join('');
     } else
