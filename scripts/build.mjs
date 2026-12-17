@@ -11,6 +11,9 @@ for (const dir of ['assets', 'web']) {
       : { text: bytes.toString() };
   }
 }
+files['receipts.json'] = { text: await readFile('demo/receipts.json', 'utf8') };
+const captions = await readFile('demo/FanRelay.srt', 'utf8');
+files['demo.vtt'] = { text: 'WEBVTT\n\n' + captions.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2') };
 const worker = await Promise.all(
   ['rail', 'contest', 'wallet', 'api', 'index'].map((name) => readFile('worker/' + name + '.js', 'utf8'))
 );
