@@ -6,6 +6,9 @@ Views tell an artist how many times a post played. FanRelay shows how many creat
 
 [Open FanRelay](https://music.fanrelay.app/) · [Watch the 3:29 demo](demo/FanRelay.mp4) · [Check payment receipts](https://music.fanrelay.app/demo) · [Judge guide](SUBMISSION.md) · [Set up Fiber](STATION.md)
 
+**Dapps Over Apps** · Abdulkareem Oyeneye, Steven Hert and Tochuku Samuel  
+[Market research and pilot economics](MARKET.md) · [Validation log](VALIDATION.md) · [Team and project history](SUBMISSION.md#team-and-project-history)
+
 ## One campaign, two payouts
 
 A label wants to try a dance and a duet for the same hook. It funds one spot with **5 test CKB** on Nervos Fiber.
@@ -33,7 +36,7 @@ The [screen walkthrough](demo/FanRelay.mp4) uses three isolated profiles and a s
 
 [Transcript](demo/transcript.txt) · [Captions](demo/FanRelay.srt) · [Campaign export](demo/results.csv) · [Signed records](demo/receipts.json)
 
-Run `node demo/verify.mjs` to check all four signatures and amounts offline. The verification uses the public key in the records. It checks consistency within this recording. The hosted payment page shows a separate run.
+Run `node demo/verify.mjs` to check all four signatures and amounts offline. The verification uses the public key in the records. It checks consistency within this recording. The hosted video page lists these same four receipts. See the [additional tests](VALIDATION.md) for five separate runs.
 
 ## Try all three roles
 
