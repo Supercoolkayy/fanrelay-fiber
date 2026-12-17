@@ -1,0 +1,18 @@
+{
+  "name": "fanrelay-fiber",
+  "version": "1.0.0-beta.1",
+  "engines": { "node": ">=24" },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prestart": "npm run build",
+    "start": "node server.mjs",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm test && npm run validate",
+    "test:browser": "npm run build && node dev/browser.mjs && node dev/multiplayer.mjs",
+    "devnet": "npm run build && node dev/local-pilot.mjs",
+    "validate": "node scripts/validate-artifact.mjs"
+  }
+}

@@ -1,0 +1,17 @@
+dist/
+site.tar.gz
+data/
+outputs/
+.env
+.env.*
+node_modules/
+*.log
+*.pem
+*.db
+*.db-*
+*.sqlite*
+*.key
+*.pfx
+*.tar.gz
+playwright-report/
+test-results/
