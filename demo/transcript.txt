@@ -1,0 +1,45 @@
+00:00  Let me show you how to run a song campaign on FanRelay. I'll switch between three different profiles so you can see where the money goes.
+
+00:08  I'll start in Discover. I can look for a song, filter for campaigns with a promoter bonus, or see what the community's running.
+
+00:16  Let's search for Davido. I'll use Fall as an example. Here's the brief, the music preview and a link straight to the sound on TikTok.
+
+00:25  I'll click Use this song. The title, artist and both links are already here. I could also start from scratch with a link to an original sound.
+
+00:34  I'll pick a cover and give people two ways to join in. Try the two-step, or do a duet. I'll leave this one unlisted and share it by link.
+
+00:43  Here on the right, I can change the fee, the bonus, and how long the campaign runs. Set the bonus to zero if you don't need promoters.
+
+00:51  For one spot, that's four CKB for the video and one for the referral. The most I can spend is five. I'll save the draft.
+
+01:00  Now I'll fund it. We're on a private Nervos Fiber network, so I'm using the shared test fund. No one has to buy tokens to try this.
+
+01:09  There's the deposit. If I open the receipt, I can see that the sender succeeded, the recipient was paid, and FanRelay verified the signature.
+
+01:18  I'll publish it. I can copy the campaign link, or download this QR code to put on a poster. I can also pause entries and reopen them.
+
+01:28  I've opened that link as a promoter. I don't need to make a video. Down here I can get my own referral link, and send it to a creator.
+
+01:37  Here's what the creator sees. This message confirms who brought me in. I still earn the full four if the artist approves my video.
+
+01:45  I'll choose the duet. Normally I'd open the sound, post on TikTok, and paste the full video link here. For this walkthrough, I'm using a sample link.
+
+01:55  I'll submit it. It's in review, and I can follow it from My rewards.
+
+02:00  Back in the artist's Studio, there's one video waiting. This is where I'd open the post and check it against the brief.
+
+02:07  I could decline it and leave feedback. I'll approve this sample instead. Now the creator and promoter can claim separately.
+
+02:15  I'm back in the creator's account. I'll open Rewards and add those four to my wallet. FanRelay handles the receiving invoice for me.
+
+02:24  Here's the balance. If I expand this payment and click Verify receipt, I can check the amount and the payment hash.
+
+02:32  I'll switch to the promoter. There's my referral bonus. I'll collect it, then check the wallet. That's one CKB, with its own receipt.
+
+02:44  Let's go back to the artist. Both payments show up as paid. The duet cost five per approval, including the referral. I can download the results as a spreadsheet.
+
+02:56  One last thing. As the creator, I can put those four towards a campaign of my own. I'll choose another song, save the draft, and use my wallet balance.
+
+03:11  That's funded. The four went into the new campaign, and I can see that transfer in my wallet history.
+
+03:17  To try it yourself, go to music.fanrelay.app. Choose Try all three roles. Or open Watch Fiber payments to check the receipts from an earlier run.

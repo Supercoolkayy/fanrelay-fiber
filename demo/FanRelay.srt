@@ -1,0 +1,324 @@
+1
+00:00:00,445 --> 00:00:01,409
+Let me show you how
+
+2
+00:00:01,414 --> 00:00:03,937
+to run a song campaign on FanRelay.
+
+3
+00:00:03,942 --> 00:00:05,944
+I'll switch between three different profiles
+
+4
+00:00:05,949 --> 00:00:07,725
+so you can see where the money goes.
+
+5
+00:00:08,547 --> 00:00:10,634
+I'll start in Discover.
+
+6
+00:00:10,639 --> 00:00:12,372
+I can look for a song, filter
+
+7
+00:00:12,377 --> 00:00:16,140
+for campaigns with a promoter bonus, or see what the community's running.
+
+8
+00:00:16,467 --> 00:00:18,366
+Let's search for Davido.
+
+9
+00:00:18,371 --> 00:00:20,671
+I'll use Fall as an example.
+
+10
+00:00:20,676 --> 00:00:22,603
+Here's the brief, the music preview
+
+11
+00:00:22,608 --> 00:00:24,762
+and a link straight to the sound on TikTok.
+
+12
+00:00:25,092 --> 00:00:27,022
+I'll click Use this song.
+
+13
+00:00:27,027 --> 00:00:30,717
+The title, artist and both links are already here.
+
+14
+00:00:30,722 --> 00:00:32,735
+I could also start from scratch with a link
+
+15
+00:00:32,740 --> 00:00:34,008
+to an original sound.
+
+16
+00:00:34,339 --> 00:00:37,592
+I'll pick a cover and give people two ways to join in.
+
+17
+00:00:37,597 --> 00:00:40,341
+Try the two-step, or do a duet.
+
+18
+00:00:40,346 --> 00:00:42,897
+I'll leave this one unlisted and share it by link.
+
+19
+00:00:43,229 --> 00:00:45,572
+Here on the right, I can change the fee,
+
+20
+00:00:45,577 --> 00:00:48,872
+the bonus, and how long the campaign runs.
+
+21
+00:00:48,877 --> 00:00:51,617
+Set the bonus to zero if you don't need promoters.
+
+22
+00:00:51,941 --> 00:00:53,958
+For one spot, that's four CKB
+
+23
+00:00:53,963 --> 00:00:56,553
+for the video and one for the referral.
+
+24
+00:00:56,558 --> 00:00:58,857
+The most I can spend is five.
+
+25
+00:00:58,862 --> 00:01:00,123
+I'll save the draft.
+
+26
+00:01:00,448 --> 00:01:02,344
+Now I'll fund it.
+
+27
+00:01:02,349 --> 00:01:04,568
+We're on a private Nervos Fiber network,
+
+28
+00:01:04,573 --> 00:01:06,940
+so I'm using the shared test fund.
+
+29
+00:01:06,945 --> 00:01:09,226
+No one has to buy tokens to try this.
+
+30
+00:01:09,554 --> 00:01:11,357
+There's the deposit.
+
+31
+00:01:11,362 --> 00:01:12,862
+If I open the receipt,
+
+32
+00:01:12,867 --> 00:01:14,926
+I can see that the sender succeeded,
+
+33
+00:01:14,931 --> 00:01:18,265
+the recipient was paid, and FanRelay verified the signature.
+
+34
+00:01:18,591 --> 00:01:20,205
+I'll publish it.
+
+35
+00:01:20,210 --> 00:01:21,805
+I can copy the campaign link,
+
+36
+00:01:21,810 --> 00:01:24,890
+or download this QR code to put on a poster.
+
+37
+00:01:24,895 --> 00:01:27,214
+I can also pause entries and reopen them.
+
+38
+00:01:28,600 --> 00:01:31,167
+I've opened that link as a promoter.
+
+39
+00:01:31,172 --> 00:01:33,257
+I don't need to make a video.
+
+40
+00:01:33,262 --> 00:01:35,821
+Down here I can get my own referral link,
+
+41
+00:01:35,826 --> 00:01:37,141
+and send it to a creator.
+
+42
+00:01:37,469 --> 00:01:39,706
+Here's what the creator sees.
+
+43
+00:01:39,711 --> 00:01:42,523
+This message confirms who brought me in.
+
+44
+00:01:42,528 --> 00:01:45,597
+I still earn the full four if the artist approves my video.
+
+45
+00:01:45,922 --> 00:01:47,783
+I'll choose the duet.
+
+46
+00:01:47,788 --> 00:01:50,690
+Normally I'd open the sound, post on TikTok,
+
+47
+00:01:50,695 --> 00:01:52,982
+and paste the full video link here.
+
+48
+00:01:52,987 --> 00:01:55,552
+For this walkthrough, I'm using a sample link.
+
+49
+00:01:55,894 --> 00:01:57,566
+I'll submit it.
+
+50
+00:01:57,571 --> 00:02:00,625
+It's in review, and I can follow it from My rewards.
+
+51
+00:02:00,973 --> 00:02:04,681
+Back in the artist's Studio, there's one video waiting.
+
+52
+00:02:04,686 --> 00:02:06,173
+This is where I'd open the post
+
+53
+00:02:06,178 --> 00:02:07,642
+and check it against the brief.
+
+54
+00:02:07,974 --> 00:02:10,577
+I could decline it and leave feedback.
+
+55
+00:02:10,582 --> 00:02:12,983
+I'll approve this sample instead.
+
+56
+00:02:12,988 --> 00:02:15,629
+Now the creator and promoter can claim separately.
+
+57
+00:02:15,966 --> 00:02:18,443
+I'm back in the creator's account.
+
+58
+00:02:18,448 --> 00:02:21,807
+I'll open Rewards and add those four to my wallet.
+
+59
+00:02:21,812 --> 00:02:24,296
+FanRelay handles the receiving invoice for me.
+
+60
+00:02:24,628 --> 00:02:26,448
+Here's the balance.
+
+61
+00:02:26,453 --> 00:02:29,464
+If I expand this payment and click Verify receipt,
+
+62
+00:02:29,469 --> 00:02:31,778
+I can check the amount and the payment hash.
+
+63
+00:02:32,797 --> 00:02:34,890
+I'll switch to the promoter.
+
+64
+00:02:34,895 --> 00:02:37,082
+There's my referral bonus.
+
+65
+00:02:37,087 --> 00:02:39,952
+I'll collect it, then check the wallet.
+
+66
+00:02:39,957 --> 00:02:42,604
+That's one CKB, with its own receipt.
+
+67
+00:02:44,789 --> 00:02:47,118
+Let's go back to the artist.
+
+68
+00:02:47,123 --> 00:02:49,569
+Both payments show up as paid.
+
+69
+00:02:49,574 --> 00:02:53,526
+The duet cost five per approval, including the referral.
+
+70
+00:02:53,531 --> 00:02:55,926
+I can download the results as a spreadsheet.
+
+71
+00:02:56,262 --> 00:02:57,802
+One last thing.
+
+72
+00:02:57,807 --> 00:02:59,855
+As the creator, I can put those four
+
+73
+00:02:59,860 --> 00:03:01,998
+towards a campaign of my own.
+
+74
+00:03:02,003 --> 00:03:06,058
+I'll choose another song, save the draft, and use my wallet balance.
+
+75
+00:03:11,291 --> 00:03:12,858
+That's funded.
+
+76
+00:03:12,863 --> 00:03:14,861
+The four went into the new campaign,
+
+77
+00:03:14,866 --> 00:03:17,189
+and I can see that transfer in my wallet history.
+
+78
+00:03:17,515 --> 00:03:21,540
+To try it yourself, go to music.fanrelay.app.
+
+79
+00:03:21,545 --> 00:03:23,788
+Choose Try all three roles.
+
+80
+00:03:23,793 --> 00:03:25,302
+Or open Watch Fiber payments
+
+81
+00:03:25,307 --> 00:03:27,319
+to check the receipts from an earlier run.
+
